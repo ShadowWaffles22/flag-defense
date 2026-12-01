@@ -1,0 +1,14 @@
+alpha 1.3.1 - Universal parts & gun upgrades
+
+- NEW Forest bosses: the Goblin Gang (wave 5, a chief with four goblin helpers), the Ancient Tree (wave 10, throws acorns) and the Fairy Queen (wave 15, hovers, casts sparkles, dashes)
+- NEW Orbital Remote: a 1% find in diamond chests. Hit FIRE for a cinematic missile strike from Jupiter that clears the whole wave
+- NEW Two colours on your gun (main and accent), and other players see both
+- NEW First-person hands on every gun, with all reloads on the right side of the screen
+- NEW Frame rate slider in settings (30 to 60)
+- CHANGE The Hammer is now a Bat: hold to charge, let go to swing, launches beans at high charge. It has a charge bar and works on mobile. Hold a hotbar slot for 2 seconds to drop the item
+- NEW Volcano bosses (Lava Rocks, Lava Snake, Lava Dragon), a rebuilt island map and custom dragon sounds
+- NEW Winter map with Frosty, Santa's Sleigh and Krampus, seasonal cosmetics and falling snow on the menu
+- NEW Quests (daily, weekly, monthly), coin / XP / diamond doublers, and Forest and Volcano unlocking at levels 10 and 20
+- NEW Rare supply-van upgrade "Sharpened Rounds": every gun deals 15% more damage
+- FIXED Co-op: clients now see downed beans, boss deaths, bombers, magma balls and gun colours like the host does. Dropped players are removed after 15 seconds, and a new host takes over if the host leaves
+- FIXED Launched beans keep their damage, and the game no longer freezes after opening chests
